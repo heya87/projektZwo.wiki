@@ -1,11 +1,14 @@
 ## User-Management
-Freiwillige und Betreiber können sich anmelden und haben unterschiedliche Ansichten auf die für Sie relevanten Werkzeuge. 
+Freiwillige und Organsiatoren können sich anmelden und haben unterschiedliche Ansichten auf die für Sie relevanten Werkzeuge. 
 
-## Securtiy Modul
-tbd.
+## Securtiy-Modul
+Login / Logout
+
+## Profil-Modul
+Freiwillige müssen ein Profil mit Ihren Koordinaten (Requirements klären) anlegen. Dieses ist wiederum von den Organisatoren ersichtlich.
 
 ## Bearbeiten für Freiwillige
-Freiwillige können sich für Schichten eintragen oder abmelden. 
+Freiwillige können sich für Schichten eintragen oder abmelden, sowie bemerkungen zu diesen hinterlassen. 
 
 ## Übersicht für Freiwillige
 Dazu hat der Freiwillige zwei Ansichten: Eine Übersicht über alle und eine über die eigenen Schichten.
