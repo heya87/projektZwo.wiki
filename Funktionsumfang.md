@@ -16,10 +16,10 @@ Dazu hat der Freiwillige zwei Ansichten: Eine Übersicht über alle und eine üb
 
 ## Schichterstellung
 Die Organisatorinnen müssen Schichten erfassen können. Dies findet entweder über das bestehende CMS und die bestehende Logik statt oder wird ebenfalls auf dieser Applikation bereitgestellt (@TODO: entscheidung fällen).
-# über die Applikation:
+### über die Applikation:
 * Der Organsiator kann neue Ressorts erfassen, ändern oder löschen.  
 * Die Organsiator kann in den Ressorts neue Schichten erfassen, ändern oder löschen. 
-# über das bestehende CMS:
+### über das bestehende CMS:
 * API von Wordpress-DB zur Applikation
 
 ## Übersicht für Organsiatoren
