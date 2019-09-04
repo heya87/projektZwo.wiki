@@ -1,16 +1,16 @@
 # User
-Felder
 * Name: String
 * Password: String
 * Role: String/Enum
 * Mail: String
 * Phone: String ?
-* 
+* ...
 
 # Ressort
 * Name: String
 * Place: String
 * Coordinates: String ?
+* ...
 
 # Shift
 * Ressort: Foreign Key to Ressort
